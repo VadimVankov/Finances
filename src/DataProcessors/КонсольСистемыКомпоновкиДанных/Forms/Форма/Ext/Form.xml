@@ -1,15 +1,18 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
 	<Title>
 		<v8:item>
 			<v8:lang>ru</v8:lang>
 			<v8:content>Консоль системы компоновки данных</v8:content>
 		</v8:item>
 	</Title>
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
 	<AutoTitle>false</AutoTitle>
+	<Group>Vertical</Group>
 	<CommandBarLocation>Top</CommandBarLocation>
 	<VerticalScroll>useIfNecessary</VerticalScroll>
 	<ScalingMode>Compact</ScalingMode>
+	<ShowCommandBar>true</ShowCommandBar>
 	<AutoCommandBar name="ФормаКоманднаяПанель" id="-1">
 		<Autofill>false</Autofill>
 	</AutoCommandBar>
@@ -102,6 +105,7 @@
 							<DefaultButton>true</DefaultButton>
 							<SkipOnInput>false</SkipOnInput>
 							<CommandName>Form.Command.Сформировать</CommandName>
+							<ButtonImportance>Main</ButtonImportance>
 							<ExtendedTooltip name="СформироватьРасширеннаяПодсказка" id="366"/>
 						</Button>
 					</ChildItems>
@@ -173,8 +177,10 @@
 						<Table name="ДеревоОтчетов" id="125">
 							<Representation>Tree</Representation>
 							<SkipOnInput>false</SkipOnInput>
+							<RowSelectionMode>Cell</RowSelectionMode>
 							<Header>false</Header>
-							<HorizontalLines>false</HorizontalLines>
+							<HorizontalLinesBWA>false</HorizontalLinesBWA>
+							<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 							<AutoInsertNewRow>true</AutoInsertNewRow>
 							<EnableStartDrag>true</EnableStartDrag>
 							<EnableDrag>true</EnableDrag>
@@ -339,6 +345,7 @@
 											<EditMode>EnterOnInput</EditMode>
 											<ShowInHeader>false</ShowInHeader>
 											<ShowInFooter>false</ShowInFooter>
+											<AutoEditMode>true</AutoEditMode>
 											<FileDragMode>AsFile</FileDragMode>
 											<ContextMenu name="ДеревоОтчетовТипСтрокиКонтекстноеМеню" id="148"/>
 											<ExtendedTooltip name="ДеревоОтчетовТипСтрокиРасширеннаяПодсказка" id="393"/>
@@ -346,6 +353,7 @@
 										<InputField name="ДеревоОтчетовИмя" id="128">
 											<DataPath>ДеревоОтчетов.Имя</DataPath>
 											<EditMode>EnterOnInput</EditMode>
+											<AutoEditMode>true</AutoEditMode>
 											<ContextMenu name="ДеревоОтчетовИмяКонтекстноеМеню" id="129"/>
 											<ExtendedTooltip name="ДеревоОтчетовИмяРасширеннаяПодсказка" id="394"/>
 										</InputField>
@@ -384,6 +392,8 @@
 									<v8:content>Группа пустая</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаПустаяРасширеннаяПодсказка" id="396"/>
 							<ChildItems>
 								<LabelDecoration name="Декорация" id="151">
@@ -412,6 +422,8 @@
 									<v8:content>Группа схемы компоновки данных</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаСхемыКомпоновкиДанныхРасширеннаяПодсказка" id="398"/>
 							<ChildItems>
 								<CommandBar name="Группа8" id="350">
@@ -463,6 +475,8 @@
 									<v8:content>Группа варианта</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаВариантаРасширеннаяПодсказка" id="405"/>
 							<ChildItems>
 								<Table name="Структура" id="1">
@@ -470,8 +484,8 @@
 									<Autofill>true</Autofill>
 									<SkipOnInput>false</SkipOnInput>
 									<Height>5</Height>
-									<HorizontalLines>false</HorizontalLines>
-									<UseAlternationRowColor>true</UseAlternationRowColor>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<HorizontalLinesBWA>false</HorizontalLinesBWA>
 									<InitialTreeView>ExpandAllLevels</InitialTreeView>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
@@ -528,6 +542,8 @@
 												<xr:Ref>StdPicture.DataCompositionDataParameters</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаПараметровДанныхРасширеннаяПодсказка" id="417"/>
 											<ChildItems>
 												<Table name="ПараметрыДанных" id="6">
@@ -535,6 +551,8 @@
 													<Autofill>true</Autofill>
 													<SkipOnInput>false</SkipOnInput>
 													<Width>50</Width>
+													<RowSelectionMode>Cell</RowSelectionMode>
+													<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 													<InitialTreeView>ExpandAllLevels</InitialTreeView>
 													<FileDragMode>AsFile</FileDragMode>
 													<DataPath>1:02023637-7868-4a5f-8576-835a76e0c9ba/10007</DataPath>
@@ -586,12 +604,15 @@
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
 											<Group>Horizontal</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаПользовательскихПолейРасширеннаяПодсказка" id="428"/>
 											<ChildItems>
 												<Table name="ПользовательскиеПоля" id="10">
 													<Representation>List</Representation>
 													<Autofill>true</Autofill>
 													<SkipOnInput>false</SkipOnInput>
+													<RowSelectionMode>Cell</RowSelectionMode>
+													<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 													<EnableStartDrag>true</EnableStartDrag>
 													<EnableDrag>true</EnableDrag>
 													<FileDragMode>AsFile</FileDragMode>
@@ -643,6 +664,8 @@
 												<xr:Ref>StdPicture.DataCompositionGroupFields</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаПолейГруппировкиРасширеннаяПодсказка" id="439"/>
 											<ChildItems>
 												<Pages name="СтраницыПолейГруппировки" id="14">
@@ -652,6 +675,7 @@
 														<Page name="НастройкиПолейГруппировки" id="15">
 															<Group>Horizontal</Group>
 															<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НастройкиПолейГруппировкиРасширеннаяПодсказка" id="441"/>
 															<ChildItems>
 																<Table name="ДоступныеПоляГруппировки" id="16">
@@ -661,8 +685,10 @@
 																	<Width>60</Width>
 																	<HeightInTableRows>15</HeightInTableRows>
 																	<ChoiceMode>true</ChoiceMode>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																	<VerticalLinesBWA>false</VerticalLinesBWA>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -704,6 +730,8 @@
 																	<Representation>List</Representation>
 																	<Autofill>true</Autofill>
 																	<SkipOnInput>false</SkipOnInput>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -745,6 +773,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="НедоступныеНастройкиПолейГруппировки" id="22">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НедоступныеНастройкиПолейГруппировкиРасширеннаяПодсказка" id="462"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьНедоступныхПолейГруппировки" id="23">
@@ -779,6 +809,8 @@
 												<xr:Ref>StdPicture.DataCompositionSelection</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаПолейВыбораРасширеннаяПодсказка" id="464"/>
 											<ChildItems>
 												<CheckBoxField name="ЛокальныеВыбранныеПоля" id="26">
@@ -790,7 +822,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛокальныеВыбранныеПоляКонтекстноеМеню" id="27"/>
 													<ExtendedTooltip name="ЛокальныеВыбранныеПоляРасширеннаяПодсказка" id="465"/>
 													<Events>
@@ -804,6 +835,7 @@
 														<Page name="НастройкиВыбранныхПолей" id="29">
 															<Group>Horizontal</Group>
 															<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НастройкиВыбранныхПолейРасширеннаяПодсказка" id="467"/>
 															<ChildItems>
 																<Table name="ДоступныеПоляВыбора" id="30">
@@ -813,8 +845,10 @@
 																	<Width>60</Width>
 																	<HeightInTableRows>15</HeightInTableRows>
 																	<ChoiceMode>true</ChoiceMode>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																	<VerticalLinesBWA>false</VerticalLinesBWA>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -856,6 +890,8 @@
 																	<Representation>Tree</Representation>
 																	<Autofill>true</Autofill>
 																	<SkipOnInput>false</SkipOnInput>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<InitialTreeView>ExpandAllLevels</InitialTreeView>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
@@ -898,6 +934,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="ОтключенныеНастройкиВыбранныхПолей" id="36">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="ОтключенныеНастройкиВыбранныхПолейРасширеннаяПодсказка" id="488"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьЛокальныхВыбранныхПолей" id="37">
@@ -934,6 +972,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="НедоступныеНастройкиВыбранныхПолей" id="41">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НедоступныеНастройкиВыбранныхПолейРасширеннаяПодсказка" id="491"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьНедоступныхВыбранныхПолей" id="42">
@@ -983,6 +1023,8 @@
 												<xr:Ref>StdPicture.DataCompositionFilter</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаОтбораРасширеннаяПодсказка" id="494"/>
 											<ChildItems>
 												<CheckBoxField name="ЛокальныйОтбор" id="47">
@@ -994,7 +1036,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛокальныйОтборКонтекстноеМеню" id="48"/>
 													<ExtendedTooltip name="ЛокальныйОтборРасширеннаяПодсказка" id="495"/>
 													<Events>
@@ -1008,6 +1049,7 @@
 														<Page name="НастройкиОтбора" id="50">
 															<Group>Horizontal</Group>
 															<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НастройкиОтбораРасширеннаяПодсказка" id="497"/>
 															<ChildItems>
 																<Table name="ДоступныеПоляОтбора" id="51">
@@ -1017,8 +1059,10 @@
 																	<Width>60</Width>
 																	<HeightInTableRows>15</HeightInTableRows>
 																	<ChoiceMode>true</ChoiceMode>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																	<VerticalLinesBWA>false</VerticalLinesBWA>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -1060,6 +1104,8 @@
 																	<Representation>Tree</Representation>
 																	<Autofill>true</Autofill>
 																	<SkipOnInput>false</SkipOnInput>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<InitialTreeView>ExpandAllLevels</InitialTreeView>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
@@ -1104,6 +1150,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="ОтключенныеНастройкиОтбора" id="57">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="ОтключенныеНастройкиОтбораРасширеннаяПодсказка" id="518"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьЛокальногоОтбора" id="58">
@@ -1140,6 +1188,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="НедоступныеНастройкиОтбора" id="62">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НедоступныеНастройкиОтбораРасширеннаяПодсказка" id="521"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьНедоступногоОтбора" id="63">
@@ -1189,6 +1239,8 @@
 												<xr:Ref>StdPicture.DataCompositionOrder</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаПорядкаРасширеннаяПодсказка" id="524"/>
 											<ChildItems>
 												<CheckBoxField name="ЛокальныйПорядок" id="68">
@@ -1200,7 +1252,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛокальныйПорядокКонтекстноеМеню" id="69"/>
 													<ExtendedTooltip name="ЛокальныйПорядокРасширеннаяПодсказка" id="525"/>
 													<Events>
@@ -1214,6 +1265,7 @@
 														<Page name="НастройкиПорядка" id="71">
 															<Group>Horizontal</Group>
 															<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НастройкиПорядкаРасширеннаяПодсказка" id="527"/>
 															<ChildItems>
 																<Table name="ДоступныеПоляПорядка" id="72">
@@ -1223,8 +1275,10 @@
 																	<Width>60</Width>
 																	<HeightInTableRows>15</HeightInTableRows>
 																	<ChoiceMode>true</ChoiceMode>
-																	<HorizontalLines>false</HorizontalLines>
-																	<VerticalLines>false</VerticalLines>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																	<VerticalLinesBWA>false</VerticalLinesBWA>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -1266,6 +1320,8 @@
 																	<Representation>List</Representation>
 																	<Autofill>true</Autofill>
 																	<SkipOnInput>false</SkipOnInput>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -1307,6 +1363,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="ОтключенныеНастройкиПорядка" id="78">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="ОтключенныеНастройкиПорядкаРасширеннаяПодсказка" id="548"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьЛокальногоПорядка" id="79">
@@ -1343,6 +1401,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="НедоступныеНастройкиПорядка" id="83">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НедоступныеНастройкиПорядкаРасширеннаяПодсказка" id="551"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьНедоступногоПорядка" id="84">
@@ -1392,6 +1452,8 @@
 												<xr:Ref>StdPicture.DataCompositionConditionalAppearance</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаУсловногоОформленияРасширеннаяПодсказка" id="554"/>
 											<ChildItems>
 												<CheckBoxField name="ЛокальноеУсловноеОформление" id="89">
@@ -1403,7 +1465,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛокальноеУсловноеОформлениеКонтекстноеМеню" id="90"/>
 													<ExtendedTooltip name="ЛокальноеУсловноеОформлениеРасширеннаяПодсказка" id="555"/>
 													<Events>
@@ -1416,12 +1477,15 @@
 													<ChildItems>
 														<Page name="НастройкиУсловногоОформления" id="92">
 															<Group>Horizontal</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НастройкиУсловногоОформленияРасширеннаяПодсказка" id="557"/>
 															<ChildItems>
 																<Table name="УсловноеОформление" id="93">
 																	<Representation>List</Representation>
 																	<Autofill>true</Autofill>
 																	<SkipOnInput>false</SkipOnInput>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<EnableStartDrag>true</EnableStartDrag>
 																	<EnableDrag>true</EnableDrag>
 																	<FileDragMode>AsFile</FileDragMode>
@@ -1464,6 +1528,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="ОтключенныеНастройкиУсловногоОформления" id="96">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="ОтключенныеНастройкиУсловногоОформленияРасширеннаяПодсказка" id="568"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьЛокальногоУсловногоОформления" id="97">
@@ -1500,6 +1566,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="НедоступныеНастройкиУсловногоОформления" id="101">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НедоступныеНастройкиУсловногоОформленияРасширеннаяПодсказка" id="571"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьНедоступногоУсловногоОформления" id="102">
@@ -1549,6 +1617,8 @@
 												<xr:Ref>StdPicture.DataCompositionOutputParameters</xr:Ref>
 												<xr:LoadTransparent>true</xr:LoadTransparent>
 											</Picture>
+											<Group>Vertical</Group>
+											<ScrollOnCompress>false</ScrollOnCompress>
 											<ExtendedTooltip name="СтраницаПараметровВыводаРасширеннаяПодсказка" id="574"/>
 											<ChildItems>
 												<CheckBoxField name="ЛокальныеПараметрыВывода" id="107">
@@ -1560,7 +1630,6 @@
 														</v8:item>
 													</Title>
 													<TitleLocation>Right</TitleLocation>
-													<CheckBoxType>Auto</CheckBoxType>
 													<ContextMenu name="ЛокальныеПараметрыВыводаКонтекстноеМеню" id="108"/>
 													<ExtendedTooltip name="ЛокальныеПараметрыВыводаРасширеннаяПодсказка" id="575"/>
 													<Events>
@@ -1573,6 +1642,7 @@
 													<ChildItems>
 														<Page name="НастройкиПараметровВывода" id="110">
 															<Group>Horizontal</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НастройкиПараметровВыводаРасширеннаяПодсказка" id="577"/>
 															<ChildItems>
 																<Table name="ПараметрыВывода" id="111">
@@ -1580,6 +1650,8 @@
 																	<Autofill>true</Autofill>
 																	<SkipOnInput>false</SkipOnInput>
 																	<Width>50</Width>
+																	<RowSelectionMode>Cell</RowSelectionMode>
+																	<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																	<InitialTreeView>ExpandAllLevels</InitialTreeView>
 																	<FileDragMode>AsFile</FileDragMode>
 																	<DataPath>1:02023637-7868-4a5f-8576-835a76e0c9ba/10013</DataPath>
@@ -1620,6 +1692,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="ОтключенныеНастройкиПараметровВывода" id="114">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="ОтключенныеНастройкиПараметровВыводаРасширеннаяПодсказка" id="588"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьЛокальныхПараметровВывода" id="115">
@@ -1656,6 +1730,8 @@
 															</ChildItems>
 														</Page>
 														<Page name="НедоступныеНастройкиПараметровВывода" id="119">
+															<Group>Vertical</Group>
+															<ScrollOnCompress>false</ScrollOnCompress>
 															<ExtendedTooltip name="НедоступныеНастройкиПараметровВыводаРасширеннаяПодсказка" id="591"/>
 															<ChildItems>
 																<LabelDecoration name="НадписьНедоступныхПараметровВывода" id="120">
@@ -1711,11 +1787,15 @@
 									<v8:content>Группа пользовательских настроек</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="ГруппаПользовательскихНастроекРасширеннаяПодсказка" id="594"/>
 							<ChildItems>
 								<Table name="КомпоновщикНастроекПользовательскиеНастройки" id="135">
 									<Autofill>true</Autofill>
 									<SkipOnInput>false</SkipOnInput>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<FileDragMode>AsFile</FileDragMode>
 									<SearchStringLocation>None</SearchStringLocation>
 									<ViewStatusLocation>None</ViewStatusLocation>
@@ -1809,6 +1889,8 @@
 									<v8:content>Страница результат табличный документ</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаРезультатТабличныйДокументРасширеннаяПодсказка" id="607"/>
 							<ChildItems>
 								<SpreadSheetDocumentField name="РезультатТабличныйДокумент" id="156">
@@ -1867,6 +1949,8 @@
 									<v8:content>Страница макет компоновки данных</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаМакетКомпоновкиДанныхРасширеннаяПодсказка" id="612"/>
 							<ChildItems>
 								<TextDocumentField name="ТекстМакетаКомпоновкиДанных" id="177">
@@ -1919,6 +2003,8 @@
 									<v8:content>Страница результат компоновки данных XML</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаРезультатКомпоновкиДанныхXMLРасширеннаяПодсказка" id="619"/>
 							<ChildItems>
 								<TextDocumentField name="ТекстРезультатаКомпоновкиДанных" id="319">
@@ -1977,6 +2063,8 @@
 									<v8:content>Страница исполняемые настройки</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаИсполняемыеНастройкиРасширеннаяПодсказка" id="625"/>
 							<ChildItems>
 								<UsualGroup name="ГруппаВарианта1" id="179">
@@ -2003,8 +2091,8 @@
 											<Autofill>true</Autofill>
 											<SkipOnInput>false</SkipOnInput>
 											<Height>5</Height>
-											<HorizontalLines>false</HorizontalLines>
-											<UseAlternationRowColor>true</UseAlternationRowColor>
+											<RowSelectionMode>Cell</RowSelectionMode>
+											<HorizontalLinesBWA>false</HorizontalLinesBWA>
 											<InitialTreeView>ExpandAllLevels</InitialTreeView>
 											<EnableStartDrag>true</EnableStartDrag>
 											<EnableDrag>true</EnableDrag>
@@ -2062,6 +2150,8 @@
 														<xr:Ref>StdPicture.DataCompositionDataParameters</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаПараметровДанных1РасширеннаяПодсказка" id="638"/>
 													<ChildItems>
 														<Table name="ПараметрыДанных1" id="185">
@@ -2069,6 +2159,8 @@
 															<Autofill>true</Autofill>
 															<SkipOnInput>false</SkipOnInput>
 															<Width>50</Width>
+															<RowSelectionMode>Cell</RowSelectionMode>
+															<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 															<InitialTreeView>ExpandAllLevels</InitialTreeView>
 															<FileDragMode>AsFile</FileDragMode>
 															<DataPath>Items.Структура1.CurrentData.ItemDataParameters</DataPath>
@@ -2117,12 +2209,15 @@
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
 													<Group>Horizontal</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаПользовательскихПолей1РасширеннаяПодсказка" id="649"/>
 													<ChildItems>
 														<Table name="ПользовательскиеПоля1" id="189">
 															<Representation>List</Representation>
 															<Autofill>true</Autofill>
 															<SkipOnInput>false</SkipOnInput>
+															<RowSelectionMode>Cell</RowSelectionMode>
+															<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 															<EnableStartDrag>true</EnableStartDrag>
 															<EnableDrag>true</EnableDrag>
 															<FileDragMode>AsFile</FileDragMode>
@@ -2171,6 +2266,8 @@
 														<xr:Ref>StdPicture.DataCompositionGroupFields</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаПолейГруппировки1РасширеннаяПодсказка" id="660"/>
 													<ChildItems>
 														<Pages name="СтраницыПолейГруппировки1" id="193">
@@ -2180,6 +2277,7 @@
 																<Page name="НастройкиПолейГруппировки1" id="194">
 																	<Group>Horizontal</Group>
 																	<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НастройкиПолейГруппировки1РасширеннаяПодсказка" id="662"/>
 																	<ChildItems>
 																		<Table name="ДоступныеПоляГруппировки1" id="195">
@@ -2189,8 +2287,10 @@
 																			<Width>60</Width>
 																			<HeightInTableRows>15</HeightInTableRows>
 																			<ChoiceMode>true</ChoiceMode>
-																			<HorizontalLines>false</HorizontalLines>
-																			<VerticalLines>false</VerticalLines>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2230,6 +2330,8 @@
 																			<Representation>List</Representation>
 																			<Autofill>true</Autofill>
 																			<SkipOnInput>false</SkipOnInput>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2268,6 +2370,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="НедоступныеНастройкиПолейГруппировки1" id="201">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НедоступныеНастройкиПолейГруппировки1РасширеннаяПодсказка" id="683"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНедоступныхПолейГруппировки1" id="202">
@@ -2302,6 +2406,8 @@
 														<xr:Ref>StdPicture.DataCompositionSelection</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаПолейВыбора1РасширеннаяПодсказка" id="685"/>
 													<ChildItems>
 														<CheckBoxField name="ЛокальныеВыбранныеПоля1" id="205">
@@ -2313,7 +2419,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛокальныеВыбранныеПоля1КонтекстноеМеню" id="206"/>
 															<ExtendedTooltip name="ЛокальныеВыбранныеПоля1РасширеннаяПодсказка" id="686"/>
 															<Events>
@@ -2327,6 +2432,7 @@
 																<Page name="НастройкиВыбранныхПолей1" id="208">
 																	<Group>Horizontal</Group>
 																	<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НастройкиВыбранныхПолей1РасширеннаяПодсказка" id="688"/>
 																	<ChildItems>
 																		<Table name="ДоступныеПоляВыбора1" id="209">
@@ -2336,8 +2442,10 @@
 																			<Width>60</Width>
 																			<HeightInTableRows>15</HeightInTableRows>
 																			<ChoiceMode>true</ChoiceMode>
-																			<HorizontalLines>false</HorizontalLines>
-																			<VerticalLines>false</VerticalLines>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2377,6 +2485,8 @@
 																			<Representation>Tree</Representation>
 																			<Autofill>true</Autofill>
 																			<SkipOnInput>false</SkipOnInput>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<InitialTreeView>ExpandAllLevels</InitialTreeView>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
@@ -2416,6 +2526,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="ОтключенныеНастройкиВыбранныхПолей1" id="215">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="ОтключенныеНастройкиВыбранныхПолей1РасширеннаяПодсказка" id="709"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьЛокальныхВыбранныхПолей1" id="216">
@@ -2452,6 +2564,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="НедоступныеНастройкиВыбранныхПолей1" id="220">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НедоступныеНастройкиВыбранныхПолей1РасширеннаяПодсказка" id="712"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНедоступныхВыбранныхПолей1" id="221">
@@ -2501,6 +2615,8 @@
 														<xr:Ref>StdPicture.DataCompositionFilter</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаОтбора1РасширеннаяПодсказка" id="715"/>
 													<ChildItems>
 														<CheckBoxField name="ЛокальныйОтбор1" id="226">
@@ -2512,7 +2628,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛокальныйОтбор1КонтекстноеМеню" id="227"/>
 															<ExtendedTooltip name="ЛокальныйОтбор1РасширеннаяПодсказка" id="716"/>
 															<Events>
@@ -2526,6 +2641,7 @@
 																<Page name="НастройкиОтбора1" id="229">
 																	<Group>Horizontal</Group>
 																	<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НастройкиОтбора1РасширеннаяПодсказка" id="718"/>
 																	<ChildItems>
 																		<Table name="ДоступныеПоляОтбора1" id="230">
@@ -2535,8 +2651,10 @@
 																			<Width>60</Width>
 																			<HeightInTableRows>15</HeightInTableRows>
 																			<ChoiceMode>true</ChoiceMode>
-																			<HorizontalLines>false</HorizontalLines>
-																			<VerticalLines>false</VerticalLines>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2576,6 +2694,8 @@
 																			<Representation>Tree</Representation>
 																			<Autofill>true</Autofill>
 																			<SkipOnInput>false</SkipOnInput>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<InitialTreeView>ExpandAllLevels</InitialTreeView>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
@@ -2617,6 +2737,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="ОтключенныеНастройкиОтбора1" id="236">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="ОтключенныеНастройкиОтбора1РасширеннаяПодсказка" id="739"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьЛокальногоОтбора1" id="237">
@@ -2653,6 +2775,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="НедоступныеНастройкиОтбора1" id="241">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НедоступныеНастройкиОтбора1РасширеннаяПодсказка" id="742"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНедоступногоОтбора1" id="242">
@@ -2702,6 +2826,8 @@
 														<xr:Ref>StdPicture.DataCompositionOrder</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаПорядка1РасширеннаяПодсказка" id="745"/>
 													<ChildItems>
 														<CheckBoxField name="ЛокальныйПорядок1" id="247">
@@ -2713,7 +2839,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛокальныйПорядок1КонтекстноеМеню" id="248"/>
 															<ExtendedTooltip name="ЛокальныйПорядок1РасширеннаяПодсказка" id="746"/>
 															<Events>
@@ -2727,6 +2852,7 @@
 																<Page name="НастройкиПорядка1" id="250">
 																	<Group>Horizontal</Group>
 																	<ChildItemsWidth>LeftNarrowest</ChildItemsWidth>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НастройкиПорядка1РасширеннаяПодсказка" id="748"/>
 																	<ChildItems>
 																		<Table name="ДоступныеПоляПорядка1" id="251">
@@ -2736,8 +2862,10 @@
 																			<Width>60</Width>
 																			<HeightInTableRows>15</HeightInTableRows>
 																			<ChoiceMode>true</ChoiceMode>
-																			<HorizontalLines>false</HorizontalLines>
-																			<VerticalLines>false</VerticalLines>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<HorizontalLinesBWA>false</HorizontalLinesBWA>
+																			<VerticalLinesBWA>false</VerticalLinesBWA>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2777,6 +2905,8 @@
 																			<Representation>List</Representation>
 																			<Autofill>true</Autofill>
 																			<SkipOnInput>false</SkipOnInput>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2815,6 +2945,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="ОтключенныеНастройкиПорядка1" id="257">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="ОтключенныеНастройкиПорядка1РасширеннаяПодсказка" id="769"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьЛокальногоПорядка1" id="258">
@@ -2851,6 +2983,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="НедоступныеНастройкиПорядка1" id="262">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НедоступныеНастройкиПорядка1РасширеннаяПодсказка" id="772"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНедоступногоПорядка1" id="263">
@@ -2900,6 +3034,8 @@
 														<xr:Ref>StdPicture.DataCompositionConditionalAppearance</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаУсловногоОформления1РасширеннаяПодсказка" id="775"/>
 													<ChildItems>
 														<CheckBoxField name="ЛокальноеУсловноеОформление1" id="268">
@@ -2911,7 +3047,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛокальноеУсловноеОформление1КонтекстноеМеню" id="269"/>
 															<ExtendedTooltip name="ЛокальноеУсловноеОформление1РасширеннаяПодсказка" id="776"/>
 															<Events>
@@ -2924,12 +3059,15 @@
 															<ChildItems>
 																<Page name="НастройкиУсловногоОформления1" id="271">
 																	<Group>Horizontal</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НастройкиУсловногоОформления1РасширеннаяПодсказка" id="778"/>
 																	<ChildItems>
 																		<Table name="УсловноеОформление1" id="272">
 																			<Representation>List</Representation>
 																			<Autofill>true</Autofill>
 																			<SkipOnInput>false</SkipOnInput>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<EnableStartDrag>true</EnableStartDrag>
 																			<EnableDrag>true</EnableDrag>
 																			<FileDragMode>AsFile</FileDragMode>
@@ -2969,6 +3107,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="ОтключенныеНастройкиУсловногоОформления1" id="275">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="ОтключенныеНастройкиУсловногоОформления1РасширеннаяПодсказка" id="789"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьЛокальногоУсловногоОформления1" id="276">
@@ -3005,6 +3145,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="НедоступныеНастройкиУсловногоОформления1" id="280">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НедоступныеНастройкиУсловногоОформления1РасширеннаяПодсказка" id="792"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНедоступногоУсловногоОформления1" id="281">
@@ -3054,6 +3196,8 @@
 														<xr:Ref>StdPicture.DataCompositionOutputParameters</xr:Ref>
 														<xr:LoadTransparent>true</xr:LoadTransparent>
 													</Picture>
+													<Group>Vertical</Group>
+													<ScrollOnCompress>false</ScrollOnCompress>
 													<ExtendedTooltip name="СтраницаПараметровВывода1РасширеннаяПодсказка" id="795"/>
 													<ChildItems>
 														<CheckBoxField name="ЛокальныеПараметрыВывода1" id="286">
@@ -3065,7 +3209,6 @@
 																</v8:item>
 															</Title>
 															<TitleLocation>Right</TitleLocation>
-															<CheckBoxType>Auto</CheckBoxType>
 															<ContextMenu name="ЛокальныеПараметрыВывода1КонтекстноеМеню" id="287"/>
 															<ExtendedTooltip name="ЛокальныеПараметрыВывода1РасширеннаяПодсказка" id="796"/>
 															<Events>
@@ -3078,6 +3221,7 @@
 															<ChildItems>
 																<Page name="НастройкиПараметровВывода1" id="289">
 																	<Group>Horizontal</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НастройкиПараметровВывода1РасширеннаяПодсказка" id="798"/>
 																	<ChildItems>
 																		<Table name="ПараметрыВывода1" id="290">
@@ -3085,6 +3229,8 @@
 																			<Autofill>true</Autofill>
 																			<SkipOnInput>false</SkipOnInput>
 																			<Width>50</Width>
+																			<RowSelectionMode>Cell</RowSelectionMode>
+																			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 																			<InitialTreeView>ExpandAllLevels</InitialTreeView>
 																			<FileDragMode>AsFile</FileDragMode>
 																			<DataPath>Items.Структура1.CurrentData.ItemOutputParameters</DataPath>
@@ -3122,6 +3268,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="ОтключенныеНастройкиПараметровВывода1" id="293">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="ОтключенныеНастройкиПараметровВывода1РасширеннаяПодсказка" id="809"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьЛокальныхПараметровВывода1" id="294">
@@ -3158,6 +3306,8 @@
 																	</ChildItems>
 																</Page>
 																<Page name="НедоступныеНастройкиПараметровВывода1" id="298">
+																	<Group>Vertical</Group>
+																	<ScrollOnCompress>false</ScrollOnCompress>
 																	<ExtendedTooltip name="НедоступныеНастройкиПараметровВывода1РасширеннаяПодсказка" id="812"/>
 																	<ChildItems>
 																		<LabelDecoration name="НадписьНедоступныхПараметровВывода1" id="299">
@@ -3215,6 +3365,8 @@
 									<v8:content>Страница исполняемые настройки XML</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаИсполняемыеНастройкиXMLРасширеннаяПодсказка" id="815"/>
 							<ChildItems>
 								<TextDocumentField name="ИсполняемыеНастройкиXML" id="311">
@@ -3267,12 +3419,16 @@
 									<v8:content>Страница результат коллекция</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаРезультатКоллекцияРасширеннаяПодсказка" id="820"/>
 							<ChildItems>
 								<Table name="РезультатДерево" id="325">
 									<Representation>Tree</Representation>
 									<CommandBarLocation>None</CommandBarLocation>
 									<SkipOnInput>false</SkipOnInput>
+									<RowSelectionMode>Cell</RowSelectionMode>
+									<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 									<AutoInsertNewRow>true</AutoInsertNewRow>
 									<EnableStartDrag>true</EnableStartDrag>
 									<EnableDrag>true</EnableDrag>
@@ -3338,6 +3494,8 @@
 									<v8:content>Страница макет для коллекции</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаМакетДляКоллекцииРасширеннаяПодсказка" id="832"/>
 							<ChildItems>
 								<TextDocumentField name="ТекстМакетаКомпоновкиДанныхДляКоллекции" id="331">
@@ -3402,6 +3560,8 @@
 									<v8:content>Страница результат коллекция XML</v8:content>
 								</v8:item>
 							</ToolTip>
+							<Group>Vertical</Group>
+							<ScrollOnCompress>false</ScrollOnCompress>
 							<ExtendedTooltip name="СтраницаРезультатКоллекцияXMLРасширеннаяПодсказка" id="839"/>
 							<ChildItems>
 								<TextDocumentField name="ТекстРезультатаКомпоновкиДанныхДляКоллекции" id="337">

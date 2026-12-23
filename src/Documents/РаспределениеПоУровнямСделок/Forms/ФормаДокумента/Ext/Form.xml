@@ -1,5 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -8,6 +10,7 @@
 		<InputField name="Номер" id="1">
 			<DataPath>Объект.Number</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
@@ -15,6 +18,7 @@
 		<InputField name="Дата" id="4">
 			<DataPath>Объект.Date</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
@@ -22,6 +26,8 @@
 		<InputField name="БрокерскийСчет" id="7">
 			<DataPath>Объект.БрокерскийСчет</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<MarkRequiredComplete>true</MarkRequiredComplete>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 			<ContextMenu name="БрокерскийСчетКонтекстноеМеню" id="8"/>
@@ -30,6 +36,8 @@
 		<InputField name="Акция" id="10">
 			<DataPath>Объект.Акция</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<MarkRequiredComplete>true</MarkRequiredComplete>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<AutoMarkIncomplete>true</AutoMarkIncomplete>
 			<ContextMenu name="АкцияКонтекстноеМеню" id="11"/>
@@ -43,7 +51,9 @@
 		</InputField>
 		<Table name="Распеделение" id="13">
 			<Representation>List</Representation>
+			<RowSelectionMode>Cell</RowSelectionMode>
 			<Footer>true</Footer>
+			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 			<AutoInsertNewRow>true</AutoInsertNewRow>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
@@ -105,6 +115,7 @@
 				<LabelField name="РаспеделениеНомерСтроки" id="26">
 					<DataPath>Объект.Распределение.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>3</MaxWidth>
 					<ContextMenu name="РаспеделениеНомерСтрокиКонтекстноеМеню" id="27"/>
@@ -128,6 +139,7 @@
 						<InputField name="РаспеделениеУровень" id="29">
 							<DataPath>Объект.Распределение.Уровень</DataPath>
 							<EditMode>EnterOnInput</EditMode>
+							<AutoEditMode>true</AutoEditMode>
 							<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 							<ContextMenu name="РаспеделениеУровеньКонтекстноеМеню" id="30"/>
 							<ExtendedTooltip name="РаспеделениеУровеньРасширеннаяПодсказка" id="31"/>
@@ -157,6 +169,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>1</MaxWidth>
 									<ContextMenu name="РаспеделениеУровеньЦенаПокупкиКонтекстноеМеню" id="38"/>
@@ -171,6 +184,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<AutoMaxWidth>false</AutoMaxWidth>
 									<MaxWidth>1</MaxWidth>
 									<ContextMenu name="РаспеделениеУровеньКоличествоПокупкиКонтекстноеМеню" id="59"/>
@@ -185,6 +199,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РаспеделениеУровеньЦенаПродажиКонтекстноеМеню" id="41"/>
 									<ExtendedTooltip name="РаспеделениеУровеньЦенаПродажиРасширеннаяПодсказка" id="42"/>
 								</LabelField>
@@ -197,6 +212,7 @@
 										</v8:item>
 									</Title>
 									<EditMode>EnterOnInput</EditMode>
+									<AutoEditMode>true</AutoEditMode>
 									<ContextMenu name="РаспеделениеУровеньКоличествоПродажиКонтекстноеМеню" id="62"/>
 									<ExtendedTooltip name="РаспеделениеУровеньКоличествоПродажиРасширеннаяПодсказка" id="63"/>
 								</LabelField>
@@ -208,6 +224,7 @@
 					<DataPath>Объект.Распределение.КоличествоПокупки</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FooterDataPath>Объект.Распределение.TotalКоличествоПокупки</FooterDataPath>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>1</MaxWidth>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
@@ -218,6 +235,7 @@
 					<DataPath>Объект.Распределение.КоличествоПродажи</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FooterDataPath>Объект.Распределение.TotalКоличествоПродажи</FooterDataPath>
+					<AutoEditMode>true</AutoEditMode>
 					<AutoMaxWidth>false</AutoMaxWidth>
 					<MaxWidth>1</MaxWidth>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>

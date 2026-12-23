@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
 	<ConfigVersions>
 		<Metadata name="AccumulationRegister.ДенежныеСредства" id="f701279d-a72b-4824-953a-6bd8fddb58e2" configVersion="59c85abcfa7d2d4f8d8949594e6af2cf00000000">
 			<Metadata name="AccumulationRegister.ДенежныеСредства.Resource.Сумма" id="66384fb6-01b2-4af6-b64d-b88a900cda94"/>
@@ -21,20 +21,21 @@
 			<Metadata name="AccumulationRegister.УчетАкций.Dimension.БрокерскийСчет" id="f9425d2f-b5d9-4ab4-93ed-4df165d294e6"/>
 		</Metadata>
 		<Metadata name="AccumulationRegister.УчетАкций.Help" id="a64635e3-c7bb-4973-8a89-bf90724e0f9c.0" configVersion="10d8625aba6cbd4baf31c5df51a295b600000000"/>
-		<Metadata name="Catalog.Акции" id="cfdc6657-a3b5-4509-8bfa-384a4c2539f7" configVersion="d5048e819d424044bb0988ae5c8245a600000000">
+		<Metadata name="Catalog.Акции" id="cfdc6657-a3b5-4509-8bfa-384a4c2539f7" configVersion="c320703957dd264aa8de503aea03920b00000000">
 			<Metadata name="Catalog.Акции.Attribute.ШагЦены" id="05300e5f-b5d3-493a-8288-60d61f9626fe"/>
 			<Metadata name="Catalog.Акции.Attribute.ТипАкции" id="1b415c4c-3920-42b6-950a-5a049583fa56"/>
 			<Metadata name="Catalog.Акции.Attribute.УчетПоСтратегии" id="2836415d-9741-4b0b-a864-40660c21187d"/>
 			<Metadata name="Catalog.Акции.Attribute.Тикер" id="30ac3543-0f4a-41e2-b7da-a19a28c87cb5"/>
 			<Metadata name="Catalog.Акции.Attribute.ВидУчетаПоСтратегии" id="322b4fa4-5e85-4b86-9b94-9a78b58f773a"/>
+			<Metadata name="Catalog.Акции.Attribute.Категория" id="433e1db9-5ed6-47b1-b528-c5c67362a347"/>
 			<Metadata name="Catalog.Акции.Command.ПолучитьКурс" id="cb32c8be-4c56-4e82-a897-8aba616d5bac"/>
 			<Metadata name="Catalog.Акции.Command.ЗагрузитьКурсы" id="d61016df-7671-4a1f-ab1d-56dd965e4fc7"/>
 			<Metadata name="Catalog.Акции.Attribute.ЗагружатьКурс" id="e1f59555-705b-43b9-869a-a37351855670"/>
 		</Metadata>
 		<Metadata name="Catalog.Акции.Command.ЗагрузитьКурсы.CommandModule" id="d61016df-7671-4a1f-ab1d-56dd965e4fc7.2" configVersion="4678440bef24b742ba89f2f16000c7c700000000"/>
 		<Metadata name="Catalog.Акции.Command.ПолучитьКурс.CommandModule" id="cb32c8be-4c56-4e82-a897-8aba616d5bac.2" configVersion="a6cab6056a5a504ba1aeff93603f9c0b00000000"/>
-		<Metadata name="Catalog.Акции.Form.ФормаЭлемента" id="802544cc-c085-4fdf-9c8a-233a80bc45c8" configVersion="b4193d5ec1edd84990ad8aac2a6b886900000000"/>
-		<Metadata name="Catalog.Акции.Form.ФормаЭлемента.Form" id="802544cc-c085-4fdf-9c8a-233a80bc45c8.0" configVersion="c06801019cbcce44ba9e30bfefe540bf00000000"/>
+		<Metadata name="Catalog.Акции.Form.ФормаЭлемента" id="802544cc-c085-4fdf-9c8a-233a80bc45c8" configVersion="a513c9bffdd3964bb86add8a599fc0ee00000000"/>
+		<Metadata name="Catalog.Акции.Form.ФормаЭлемента.Form" id="802544cc-c085-4fdf-9c8a-233a80bc45c8.0" configVersion="7b7ee5a1a27c5a47abd31762ca9b350100000000"/>
 		<Metadata name="Catalog.Акции.ManagerModule" id="cfdc6657-a3b5-4509-8bfa-384a4c2539f7.3" configVersion="d5c00d3e64b28042acb66c93ffa4cc3700000000"/>
 		<Metadata name="Catalog.Акции.ObjectModule" id="cfdc6657-a3b5-4509-8bfa-384a4c2539f7.0" configVersion="0c324ea501249d47a671cb55926c9e4b00000000"/>
 		<Metadata name="Catalog.БрокерскиеСчета" id="99d5a1a7-e3bf-400c-8257-94a6697328b9" configVersion="9c19410036ce7f45ac75bdb92f51d9f000000000">
@@ -48,18 +49,28 @@
 		</Metadata>
 		<Metadata name="Catalog.БрокерскиеСчета.Form.ФормаЭлемента" id="2f19d2fc-a61d-482c-842d-4a9c90b0d44e" configVersion="ee90fd4a0f085e4e8673aaa8de94c37a00000000"/>
 		<Metadata name="Catalog.БрокерскиеСчета.Form.ФормаЭлемента.Form" id="2f19d2fc-a61d-482c-842d-4a9c90b0d44e.0" configVersion="7ccd7a964dfb0f4d827d5e0e3b1c61fa00000000"/>
+		<Metadata name="Catalog.КатегорииАктивов" id="70672ab9-89cd-4d9e-8f3d-1c63b29279f7" configVersion="d7bbddae72996c419c36fcbaa58ff0ca00000000"/>
+		<Metadata name="Catalog.КатегорииАктивов.Predefined" id="70672ab9-89cd-4d9e-8f3d-1c63b29279f7.1c" configVersion="a9fa363dd75dce4eaf3442492c76a48e00000000"/>
 		<Metadata name="Catalog.КодыКлиента" id="39d6a4ba-f5fe-4efb-b9a6-e13ea1744569" configVersion="d3710a25e995424f85f4a87b9f09fe3700000000"/>
 		<Metadata name="Catalog.КодыКлиента.Form.ФормаСписка" id="ff5d8554-1ca2-47cb-8b82-6ac81e828598" configVersion="50e7de1b5f34a346a6f346024d5cfbe600000000"/>
 		<Metadata name="Catalog.КодыКлиента.Form.ФормаСписка.Form" id="ff5d8554-1ca2-47cb-8b82-6ac81e828598.0" configVersion="c9791ce142cadc4d8d6384ed184d115300000000"/>
 		<Metadata name="Catalog.КодыКлиента.Form.ФормаЭлемента" id="8dfa0eab-8469-4004-8961-f02539664d9b" configVersion="53d0dd234f21f34494aa48eba5f80ffa00000000"/>
 		<Metadata name="Catalog.КодыКлиента.Form.ФормаЭлемента.Form" id="8dfa0eab-8469-4004-8961-f02539664d9b.0" configVersion="0665d847cb7a894bb103cfa1e0976aa600000000"/>
-		<Metadata name="Catalog.Контрагенты" id="48140af4-5ee4-4753-8226-80335085203c" configVersion="540a01a32fecb34090849deb9c1ea9b500000000">
+		<Metadata name="Catalog.Контрагенты" id="48140af4-5ee4-4753-8226-80335085203c" configVersion="4cb877a2653eda4a97cb1d080e1808bd00000000">
 			<Metadata name="Catalog.Контрагенты.Attribute.КПП" id="717a4623-d146-424d-949e-907895a0bcc1"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.НаименованиеПолное" id="db93fdfe-dee5-4410-aea6-3e791ad96c17"/>
 			<Metadata name="Catalog.Контрагенты.Attribute.ИНН" id="f72fbcc0-e805-4ce1-b28a-b946028f7112"/>
 		</Metadata>
 		<Metadata name="Catalog.МестаХраненияДенежныхСредств" id="2b52dbbe-aca4-4814-920d-7ded2befae90" configVersion="ce1b89b5779a33469b9f90027b19d71f00000000">
 			<Metadata name="Catalog.МестаХраненияДенежныхСредств.Attribute.БрокерскийСчет" id="f02109c9-0969-4fb7-ace7-0251bd7ebebe"/>
+		</Metadata>
+		<Metadata name="Catalog.Облигации" id="cb037b93-48fe-40bd-bd2e-d671357475d4" configVersion="c2ba9b5138822d48b79f25a017e9e48a00000000">
+			<Metadata name="Catalog.Облигации.Attribute.ПервоначальнаяНоминальнаяСтоимость" id="4b25ea21-1002-48e9-b831-0ef1ab0a4972"/>
+			<Metadata name="Catalog.Облигации.Attribute.ПолноеНаименование" id="54b4d43c-1653-49f0-8ba0-d2bf163abdbd"/>
+			<Metadata name="Catalog.Облигации.Attribute.ДатаНачалаТоргов" id="54e4f9f6-5af9-472e-a623-7ad79ac3c34b"/>
+			<Metadata name="Catalog.Облигации.Attribute.ДатаПогашения" id="97620e52-8952-4bce-a032-c0cec2c7189a"/>
+			<Metadata name="Catalog.Облигации.Attribute.КодЦеннойБумаги" id="af1b0b3d-8be3-4f84-84ae-d1dc5f87ed6e"/>
+			<Metadata name="Catalog.Облигации.Attribute.Категория" id="ce6fc6af-a075-4e52-9c80-99075e70f8e0"/>
 		</Metadata>
 		<Metadata name="Catalog.СтатьиДвиженияДенежныхСредств" id="d7d0752b-794f-46a7-b69a-8f36b94f23d8" configVersion="36fd7e3e2604d44ba4168349f507560f00000000"/>
 		<Metadata name="CommandGroup.Документы" id="a2dfc98c-a436-4491-a311-41b96b359886" configVersion="ac885bc08a7da24a84fdb1328c38e9d600000000"/>
@@ -81,10 +92,12 @@
 		<Metadata name="CommonPicture.Деньги.Picture" id="956a5e3b-c10e-4ab0-8cda-eb401d8bde2f.0" configVersion="1c1643c959cfc34d88e7f61e0f05fbd900000000"/>
 		<Metadata name="CommonPicture.НСИ" id="0e498caf-df69-493a-942f-da861ff18684" configVersion="77184e7f635e9b47b65b20ad9b5ae50d00000000"/>
 		<Metadata name="CommonPicture.НСИ.Picture" id="0e498caf-df69-493a-942f-da861ff18684.0" configVersion="0d3f88e8d6ab4d4aa6593ff61857c47200000000"/>
+		<Metadata name="CommonPicture.Облигация" id="626cfc42-7efc-4862-b934-8b3f8a41be5e" configVersion="c43bdfab4f037447a7b90c10d61fe53900000000"/>
+		<Metadata name="CommonPicture.Облигация.Picture" id="626cfc42-7efc-4862-b934-8b3f8a41be5e.0" configVersion="91195c9fdd5826498dd007133af3bed300000000"/>
 		<Metadata name="CommonPicture.УчетАкций" id="666930dd-0847-480b-9667-5088fa808949" configVersion="099c061c43e7f64da477bdf9d8fb14c800000000"/>
 		<Metadata name="CommonPicture.УчетАкций.Picture" id="666930dd-0847-480b-9667-5088fa808949.0" configVersion="917f4c28196b4141bd3688a541ff005300000000"/>
-		<Metadata name="Configuration.Финансы" id="455122d4-b430-41e0-b955-84b57b0fd251" configVersion="aa3a14d980906a47b7f1d95ed5e4891600000000"/>
-		<Metadata name="Configuration.Финансы.CommandInterface" id="a7099165-e418-4b3d-b4fd-089d7caac40c.a" configVersion="a727d2029ed6a845a7f9183eeb9e3cf600000000"/>
+		<Metadata name="Configuration.Финансы" id="455122d4-b430-41e0-b955-84b57b0fd251" configVersion="137ca3586e28a94c8a478cc871bac1b700000000"/>
+		<Metadata name="Configuration.Финансы.CommandInterface" id="a7099165-e418-4b3d-b4fd-089d7caac40c.a" configVersion="48e279826da5a747ba1c9011005ad18f00000000"/>
 		<Metadata name="Constant.ИмяФайлаЗагрузкиAccess" id="1f653f9d-4acb-4496-8e48-dd70239f5496" configVersion="a6d28f3617efa44f8a7b7b5e23457cd500000000"/>
 		<Metadata name="Constant.КомиссияБрокера" id="7093d056-9d02-4f8a-8a51-c55dc2ef28d2" configVersion="10ccc7920a25d84a8933c99e93e3c7cb00000000"/>
 		<Metadata name="Constant.ОткланениеОтВремениБиржи" id="44931b38-09fe-47ca-b4f3-679562f78876" configVersion="6031c4f0f080e7428df4606704f3240200000000"/>
@@ -364,10 +377,10 @@
 		<Metadata name="ScheduledJob.ПолучениеКурсовАкций.Schedule" id="f19345c0-4014-4f8b-8751-cecab426995c.0" configVersion="70aebbfef2868b4c97af7ff3095d0fe100000000"/>
 		<Metadata name="Subsystem.Деньги" id="0323976c-a7d6-4d76-bede-4f7119acaa24" configVersion="f20c10c12fd78941b6e6cbd105bd409900000000"/>
 		<Metadata name="Subsystem.Деньги.CommandInterface" id="0323976c-a7d6-4d76-bede-4f7119acaa24.1" configVersion="173c694eefc9664998f557372a20126c00000000"/>
-		<Metadata name="Subsystem.НСИ" id="f88e0522-112f-4081-ad25-42bd59944e27" configVersion="64b304ee0c4cc34ea6567d5f0c5e4dab00000000"/>
-		<Metadata name="Subsystem.Облигации" id="030433bd-4a05-42e0-8334-cf6135dd0f98" configVersion="e4be58bb12002b4a838ce49ab4c0bae500000000"/>
+		<Metadata name="Subsystem.НСИ" id="f88e0522-112f-4081-ad25-42bd59944e27" configVersion="1c2b8772993e8646b54b2afb8619926f00000000"/>
+		<Metadata name="Subsystem.Облигации" id="030433bd-4a05-42e0-8334-cf6135dd0f98" configVersion="75a587e49ceff044ae985e6c0451a0d300000000"/>
 		<Metadata name="Subsystem.УчетАкций" id="9c9cba15-497f-478d-8042-f077aeb72a31" configVersion="96a7cfc67770774f89a67a09584712a400000000"/>
 		<Metadata name="Subsystem.УчетАкций.CommandInterface" id="9c9cba15-497f-478d-8042-f077aeb72a31.1" configVersion="ab3dab3dfef8004789e0893efb67830100000000"/>
-		<Metadata name="Subsystem.Функциональная" id="b1b6f0ac-9810-4923-9e92-90903cdc375f" configVersion="5bd73043799e1444b9680abc54cebe6600000000"/>
+		<Metadata name="Subsystem.Функциональная" id="b1b6f0ac-9810-4923-9e92-90903cdc375f" configVersion="baffad6c03d069428a4c8a45edf5008400000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
