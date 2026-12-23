@@ -1,5 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+<Form xmlns="http://v8.1c.ru/8.3/xcf/logform" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcssch="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:pal="http://v8.1c.ru/8.1/data/ui/colors/palette" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.21">
+	<WindowOpeningMode>DontBlock</WindowOpeningMode>
+	<Group>Vertical</Group>
 	<AutoTime>CurrentOrLast</AutoTime>
 	<UsePostingMode>Auto</UsePostingMode>
 	<RepostOnWrite>true</RepostOnWrite>
@@ -8,6 +10,7 @@
 		<InputField name="Номер" id="1">
 			<DataPath>Объект.Number</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="НомерКонтекстноеМеню" id="2"/>
 			<ExtendedTooltip name="НомерРасширеннаяПодсказка" id="3"/>
@@ -15,6 +18,7 @@
 		<InputField name="Дата" id="4">
 			<DataPath>Объект.Date</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="ДатаКонтекстноеМеню" id="5"/>
 			<ExtendedTooltip name="ДатаРасширеннаяПодсказка" id="6"/>
@@ -22,13 +26,16 @@
 		<InputField name="БрокерскийСчет" id="7">
 			<DataPath>Объект.БрокерскийСчет</DataPath>
 			<EditMode>EnterOnInput</EditMode>
+			<AutoEditMode>true</AutoEditMode>
 			<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 			<ContextMenu name="БрокерскийСчетКонтекстноеМеню" id="8"/>
 			<ExtendedTooltip name="БрокерскийСчетРасширеннаяПодсказка" id="9"/>
 		</InputField>
 		<Table name="Дивиденты" id="10">
 			<Representation>List</Representation>
+			<RowSelectionMode>Cell</RowSelectionMode>
 			<Footer>true</Footer>
+			<UseAlternationRowColorBWA>false</UseAlternationRowColorBWA>
 			<AutoInsertNewRow>true</AutoInsertNewRow>
 			<EnableStartDrag>true</EnableStartDrag>
 			<EnableDrag>true</EnableDrag>
@@ -65,12 +72,14 @@
 				<LabelField name="ДивидентыНомерСтроки" id="23">
 					<DataPath>Объект.Дивиденты.LineNumber</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ContextMenu name="ДивидентыНомерСтрокиКонтекстноеМеню" id="24"/>
 					<ExtendedTooltip name="ДивидентыНомерСтрокиРасширеннаяПодсказка" id="25"/>
 				</LabelField>
 				<InputField name="ДивидентыАкция" id="26">
 					<DataPath>Объект.Дивиденты.Акция</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыАкцияКонтекстноеМеню" id="27"/>
 					<ExtendedTooltip name="ДивидентыАкцияРасширеннаяПодсказка" id="28"/>
@@ -78,6 +87,7 @@
 				<InputField name="ДивидентыДивидент" id="29">
 					<DataPath>Объект.Дивиденты.Дивидент</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыДивидентКонтекстноеМеню" id="30"/>
 					<ExtendedTooltip name="ДивидентыДивидентРасширеннаяПодсказка" id="31"/>
@@ -88,6 +98,7 @@
 				<InputField name="ДивидентыКоличествоАкций" id="32">
 					<DataPath>Объект.Дивиденты.КоличествоАкций</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыКоличествоАкцийКонтекстноеМеню" id="33"/>
 					<ExtendedTooltip name="ДивидентыКоличествоАкцийРасширеннаяПодсказка" id="34"/>
@@ -98,6 +109,7 @@
 				<InputField name="ДивидентыСуммаДивидентов" id="35">
 					<DataPath>Объект.Дивиденты.СуммаДивидентов</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыСуммаДивидентовКонтекстноеМеню" id="36"/>
 					<ExtendedTooltip name="ДивидентыСуммаДивидентовРасширеннаяПодсказка" id="37"/>
@@ -108,6 +120,7 @@
 				<InputField name="ДивидентыСтавкаНДФЛ" id="38">
 					<DataPath>Объект.Дивиденты.СтавкаНДФЛ</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыСтавкаНДФЛКонтекстноеМеню" id="39"/>
 					<ExtendedTooltip name="ДивидентыСтавкаНДФЛРасширеннаяПодсказка" id="40"/>
@@ -118,6 +131,7 @@
 				<InputField name="ДивидентыСуммаНДФЛ" id="44">
 					<DataPath>Объект.Дивиденты.СуммаНДФЛ</DataPath>
 					<EditMode>EnterOnInput</EditMode>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыСуммаНДФЛКонтекстноеМеню" id="45"/>
 					<ExtendedTooltip name="ДивидентыСуммаНДФЛРасширеннаяПодсказка" id="46"/>
@@ -129,6 +143,7 @@
 					<DataPath>Объект.Дивиденты.ЧистаяСумма</DataPath>
 					<EditMode>EnterOnInput</EditMode>
 					<FooterDataPath>Объект.Дивиденты.TotalЧистаяСумма</FooterDataPath>
+					<AutoEditMode>true</AutoEditMode>
 					<ExtendedEditMultipleValues>true</ExtendedEditMultipleValues>
 					<ContextMenu name="ДивидентыЧистаяСуммаКонтекстноеМеню" id="42"/>
 					<ExtendedTooltip name="ДивидентыЧистаяСуммаРасширеннаяПодсказка" id="43"/>
