@@ -96,7 +96,7 @@
 		<Metadata name="CommonPicture.Облигация.Picture" id="626cfc42-7efc-4862-b934-8b3f8a41be5e.0" configVersion="e9d24d364e92c14981100249b2f642c100000000"/>
 		<Metadata name="CommonPicture.УчетАкций" id="666930dd-0847-480b-9667-5088fa808949" configVersion="79038050dbac614c96231ce23fb1cb8400000000"/>
 		<Metadata name="CommonPicture.УчетАкций.Picture" id="666930dd-0847-480b-9667-5088fa808949.0" configVersion="bc093429cff07c4bac48a8c6ba49f83800000000"/>
-		<Metadata name="Configuration.Финансы" id="455122d4-b430-41e0-b955-84b57b0fd251" configVersion="5880ef188aa8244aba649f41b80ce3ab00000000"/>
+		<Metadata name="Configuration.Финансы" id="455122d4-b430-41e0-b955-84b57b0fd251" configVersion="f1d6d16efa28a84ea21d6a04548d604700000000"/>
 		<Metadata name="Configuration.Финансы.CommandInterface" id="a7099165-e418-4b3d-b4fd-089d7caac40c.a" configVersion="f29db65e069cfe47aef25cfe0c71a0b600000000"/>
 		<Metadata name="Constant.ИмяФайлаЗагрузкиAccess" id="1f653f9d-4acb-4496-8e48-dd70239f5496" configVersion="1df2c6eaf6f9aa42aa8cea6468d55d0d00000000"/>
 		<Metadata name="Constant.КомиссияБрокера" id="7093d056-9d02-4f8a-8a51-c55dc2ef28d2" configVersion="6010c6800e525748af366a66adf0300600000000"/>
