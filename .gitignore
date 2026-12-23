@@ -1,0 +1,42 @@
+# Локальные настройки, рабочие данные и результаты сборки
+/.local/
+/.build/
+.env
+.env.*
+!.env.example
+*.local.json
+*.log
+*.tmp
+*.bak
+~$*
+
+# Информационные базы, кэш и журналы 1С
+*.1[cC][dD]
+*.1[cC][lL]
+*.1[cC][dD][bB]
+*.1[cC][lL][gG]*
+1Cv8Log/
+1Cv8FTxt/
+1Cv8Temp/
+ibases.v8i
+
+# Двоичные выгрузки, обновления, обработки и отчёты
+*.[dD][tT]
+*.[cC][fF]
+*.[cC][fF][uU]
+*.[cC][fF][eE]
+*.[eE][pP][fF]
+*.[eE][rR][fF]
+
+# Локальные базы котировок и файлы блокировок Access
+*.mdb
+*.accdb
+*.ldb
+*.laccdb
+
+# Личные настройки редакторов и ОС
+/.idea/
+/.vscode/
+/.metadata/
+.DS_Store
+Thumbs.db

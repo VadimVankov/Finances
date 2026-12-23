@@ -1,0 +1,18 @@
+# Текст выгрузки 1С хранится в Git с LF, в рабочей копии с CRLF.
+*.bsl   text eol=crlf
+*.xml   text eol=crlf
+*.html  text eol=crlf
+*.os    text eol=crlf
+*.ps1   text eol=crlf
+
+*.md           text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+.editorconfig  text eol=lf
+
+*.png binary
+*.gif binary
+*.jpg binary
+*.jpeg binary
+*.mxl binary
+*.bin binary
