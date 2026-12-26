@@ -1,0 +1,12 @@
+{
+  "language": "ru",
+  "diagnostics": {
+    "mode": "on",
+    "computeTrigger": "onSave"
+  },
+  "excludePaths": [
+    "**/.build/**",
+    "**/.local/**",
+    "**/.git/**"
+  ]
+}

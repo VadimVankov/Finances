@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.21">
+	<ConfigVersions>
+		<Metadata name="CommonModule.ФТ_Регрессия" id="2c0a3021-d9dd-4ba4-b19a-a569844602be" configVersion="323b33bb6a599a6839456497c6df0a3ba56c0bdd"/>
+		<Metadata name="CommonModule.ФТ_Регрессия.Module" id="2c0a3021-d9dd-4ba4-b19a-a569844602be.0" configVersion="d3c68080037a678c626493bc83d39d5ec358534d"/>
+		<Metadata name="Configuration.FinancesTests" id="0e0f4d08-dca0-4fb1-b786-5138f83d452a" configVersion="ac40da9a6f22e6dd3cfaf1510b66d2192eafb4f7"/>
+		<Metadata name="Role.ОсновнаяРоль" id="a0147c20-ece4-4d90-9c6b-e47eda888e0f" configVersion="6ece468e0a0084113d425e8a5615aa25b6e65060"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
