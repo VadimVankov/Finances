@@ -1,0 +1,89 @@
+{
+  "src/AccumulationRegisters/СвободныеУровни/Ext/ManagerModule.bsl": {
+    "FunctionShouldHaveReturn": 1
+  },
+  "src/Catalogs/Акции/Ext/ObjectModule.bsl": {
+    "DataExchangeLoading": 1
+  },
+  "src/CommonModules/ОбщегоНазначенияКлиентСервер/Ext/Module.bsl": {
+    "CommonModuleInvalidType": 1
+  },
+  "src/CommonModules/ОбщиеПроцедурыИФункции/Ext/Module.bsl": {
+    "CommonModuleInvalidType": 1
+  },
+  "src/CommonModules/ПолучитьИсториюЦен/Ext/Module.bsl": {
+    "CommonModuleInvalidType": 1,
+    "DeprecatedCurrentDate": 1,
+    "TimeoutsInExternalResources": 1,
+    "VirtualTableCallWithoutParameters": 1
+  },
+  "src/CommonModules/ПолучитьТекущиеЦены/Ext/Module.bsl": {
+    "CommonModuleInvalidType": 1,
+    "DeprecatedCurrentDate": 1,
+    "TimeoutsInExternalResources": 1,
+    "UsingObjectNotAvailableUnix": 3
+  },
+  "src/CommonModules/РаботаСЗаявками/Ext/Module.bsl": {
+    "CommonModuleInvalidType": 1,
+    "VirtualTableCallWithoutParameters": 3
+  },
+  "src/CommonModules/СлужебныйПолучитьСтавкуНДФЛ/Ext/Module.bsl": {
+    "CommonModuleInvalidType": 1
+  },
+  "src/DataProcessors/КонсольЗапросов/Ext/ObjectModule.bsl": {
+    "ExecuteExternalCode": 1,
+    "MissingTemporaryFileDeletion": 1,
+    "StyleElementConstructors": 5,
+    "UsingObjectNotAvailableUnix": 1
+  },
+  "src/DataProcessors/КонсольЗапросов/Forms/ВыборЗапроса/Ext/Form/Module.bsl": {
+    "MissingTemporaryFileDeletion": 2
+  },
+  "src/DataProcessors/КонсольЗапросов/Forms/Граница/Ext/Form/Module.bsl": {
+    "ServerCallsInFormEvents": 1
+  },
+  "src/DataProcessors/КонсольЗапросов/Forms/ПланВыполненияЗапроса/Ext/Form/Module.bsl": {
+    "DeprecatedCurrentDate": 1,
+    "StyleElementConstructors": 1
+  },
+  "src/DataProcessors/КонсольЗапросов/Forms/Форма/Ext/Form/Module.bsl": {
+    "ServerCallsInFormEvents": 1,
+    "StyleElementConstructors": 1
+  },
+  "src/DataProcessors/КонсольСистемыКомпоновкиДанных/Forms/Форма/Ext/Form/Module.bsl": {
+    "MissingTemporaryFileDeletion": 4,
+    "ServerCallsInFormEvents": 1,
+    "UsingHardcodePath": 1
+  },
+  "src/DataProcessors/КонсольСистемыКомпоновкиДанных/Forms/ФормаРасшифровки/Ext/Form/Module.bsl": {
+    "GetFormMethod": 1
+  },
+  "src/Documents/ДивидентыПолученные/Ext/ObjectModule.bsl": {
+    "DataExchangeLoading": 1
+  },
+  "src/Documents/ДивидентыПолученные/Forms/ФормаДокумента/Ext/Form/Module.bsl": {
+    "ServerSideExportFormMethod": 1
+  },
+  "src/Documents/Заявка/Forms/ФормаДокумента/Ext/Form/Module.bsl": {
+    "FunctionShouldHaveReturn": 1
+  },
+  "src/Documents/ПокупкаАкций/Ext/ObjectModule.bsl": {
+    "DataExchangeLoading": 1
+  },
+  "src/Documents/ПоступлениеДенежныхСредств/Ext/ObjectModule.bsl": {
+    "EventHandlerInvalidSignature": 1
+  },
+  "src/Documents/ПродажаАкций/Ext/ObjectModule.bsl": {
+    "DataExchangeLoading": 1,
+    "EventHandlerInvalidSignature": 1,
+    "SelfAssign": 1,
+    "UseLessForEach": 1,
+    "VirtualTableCallWithoutParameters": 1
+  },
+  "src/Documents/РаспределениеПоУровнямСделок/Forms/ФормаДокумента/Ext/Form/Module.bsl": {
+    "IdenticalExpressions": 1
+  },
+  "src/Documents/РасходываниеДенежныхСредств/Ext/ObjectModule.bsl": {
+    "EventHandlerInvalidSignature": 1
+  }
+}
